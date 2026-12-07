@@ -1,5 +1,5 @@
 # Build
 
-```console
+```sh
 NDK="path/to/ndk" make
 ```
